@@ -10,7 +10,11 @@ Vulnerator has been designed to assist U.S. Department of Defense (DoD) cybersec
 * Defense Information Systems Agency (DISA) Security Technical Implementation Guides (STIGs)
 * Security Content Automation Protocol (SCAP) content parsed via ACAS or the SCAP Compliance Checker (SCC)<sup>1</sup>
 * Windows Automated Security Scanning Program (WASSP)  
-<sup>1</sup>Parsing from additional sources is envisaged  
+
+---
+<sup>1</sup>Parsing from additional sources is envisaged 
+ 
+---
 
 ## Next Steps
 
