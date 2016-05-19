@@ -18,4 +18,4 @@ Vulnerator has been designed to assist U.S. Department of Defense (DoD) cybersec
 
 ## Next Steps
 
-To get started, please read through the wiki, beginning with the Getting Started page.  Enjoy!
+To get started, please read through the wiki, beginning with the [Getting Started](https://github.com/Vulnerator/Vulnerator/wiki/Getting-Started) page.  Enjoy!
