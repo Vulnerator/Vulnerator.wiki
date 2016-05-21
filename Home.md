@@ -16,6 +16,8 @@ Vulnerator has been designed to assist U.S. Department of Defense (DoD) cybersec
  
 ---
 
+The above having been said, many more features are imagined and currently in development for later releases of the software; for a full detail of what lies ahead, please refer to the [Looking Ahead](https://github.com/Vulnerator/Vulnerator/wiki/Looking-Ahead) page.
+
 ## Next Steps
 
 To get started, please read through the wiki, beginning with the [Getting Started](https://github.com/Vulnerator/Vulnerator/wiki/Getting-Started) page.  Enjoy!
