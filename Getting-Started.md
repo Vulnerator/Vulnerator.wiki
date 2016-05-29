@@ -23,4 +23,4 @@ This option proves useful if you are simply interested in reviewing the source c
 2. Once the desired version is found, download the desired format via either the "Source Code (zip)" or "Source Code (tar.gz)" links
 
 ## Fork the Repository
-If you would like to contribute to the project, please feel free to sign up for a GitHub account and create a pull request; the link to do so can be found on the [Vulnerator GitHub Page](https://github.com/Vulnerator/Vulnerator)
+If you would like to contribute to the project, please feel free to sign up for a GitHub account and fork the repository to create your own version of it - alternatively, you can create your own branch of the main.  From there, create a new issue to track your contribution (if one doesn't exist), modify the code with your ideas, then create a pull request; the link to do so can be found on the [Vulnerator GitHub Page](https://github.com/Vulnerator/Vulnerator).  Once your changes have been reviewed, we will either provide additional feedback or merge the change into the master.  
