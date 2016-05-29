@@ -22,7 +22,7 @@ To get started learning the software, please continue reading or select from the
 
 ## Window Components
 If you are new to the application, please take a few moments to become acquainted with its current structure, as shown and detailed below:
-![Vulnerator Main Window](/Images/VulneratorMain.jpg)  
+![Vulnerator Main Window](Images/VulneratorMain.jpg)  
 
 1. **Page Selector:** A tab control that allows you to navigate amongst the various features of Vulnerator:
   * **Reporting:** The main feature of the application, this tab contains all of the controls related to parsing vulnerability files and creating human-readable reports from them.  This tab is the main splash page for the application
@@ -41,7 +41,7 @@ If you are new to the application, please take a few moments to become acquainte
 
 ## Changing the Theme
 To begin the process of changing the theme, click the "theme" link in the title bar, as noted above; this will launch the following flyout control:
-![Theme Flyout](/Images/ThemeFlyout.jpg)
+![Theme Flyout](Images/ThemeFlyout.jpg)  
 
 Within this pane, select either a "light" or "dark" base theme as well as any of the accent colors provided; hovering over the accent square will provide a pop-up with the color's name.
 
