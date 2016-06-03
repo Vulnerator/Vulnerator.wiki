@@ -1,1 +1,9 @@
 # Dealing with Errors
+As it stand right now, Error reporting within the application is limited (though this is in the works to be fixed).  If you come across an issue or something you'd like to see changed / enhanced, you have a few options:
+
+1. **Create an Issue in GitHub:** Speaking as a developer, this is definitely the preferred option.  Check out the [Issues]() page and see if somebody else is having the same problem.  If yes, leave a comment to help move us along.  If not, create a new issue so we know what is happening - be as detailed as possible!
+  * _Note:_ As it stands, the Vulnerator Error Log is essentially useless for releases - to be Application Security and Development (AS&D) STIG compliant, we really watered it down.  If you come across a bug, the developers will work with you directly to get more detailed error results
+2. **Check Out Gitter:** GitHub's official IM solution, Gitter provides you with instant access to a real life person (probably [Alex](https://github.com/amkuchta)).  This is a great way to get in touch with the developer as well as other users in the community - go straight to the [Vulnerator Gitter Room](https://gitter.im/Vulnerator/Vulnerator) to get started
+3. **Email the Developers:** Please, please, _please_ use this as a last resort or if you feel your issue is too sensitive to air in the open.  To find our email addresses, click the "About" link in the title bar of the application, then select the appropriate link from the newly opened flyout
+
+If you come across something, please let us know - we can't catch everything in testing (thought we certainly try!), and your input is the most valuable asset we have.  Above all else, thank you for being patient and working with us!
