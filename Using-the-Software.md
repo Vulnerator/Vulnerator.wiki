@@ -46,6 +46,9 @@ To begin the process of changing the theme, click the "theme" link in the title 
 Within this pane, select either a "light" or "dark" base theme as well as any of the accent colors provided; hovering over the accent square will provide a pop-up with the color's name.
 
 ## Parsing Files
+As the main feature of Vulnerator, parsing vulnerability files and reporting from them takes center stage within the application.
+
+1. **Select Your Reporting Options**:
 
 ### Setting Parsing Options
 
