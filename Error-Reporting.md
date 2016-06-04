@@ -1,5 +1,5 @@
 # Dealing with Errors
-As it stand right now, Error reporting within the application is limited (though this is in the works to be fixed).  If you come across an issue or something you'd like to see changed / enhanced, you have a few options:
+As it stands right now, error reporting within the application is limited (though this is in the works to be fixed).  If you come across an issue or something you'd like to see changed / enhanced, you have a few options:
 
 1. **Create an Issue in GitHub:** Speaking as a developer, this is definitely the preferred option.  Check out the [Issues]() page and see if somebody else is having the same problem.  If yes, leave a comment to help move us along.  If not, create a new issue so we know what is happening - be as detailed as possible!
   * _Note:_ As it stands, the Vulnerator Error Log is essentially useless for releases - to be Application Security and Development (AS&D) STIG compliant, we really watered it down.  If you come across a bug, the developers will work with you directly to get more detailed error results
