@@ -1,3 +1,17 @@
+# Version 6.1.2
+###### Release Date: 17 August 2016
+
+| Change Description | Associated Issue |
+| :----------------- | :--------------: |
+| Enhances error reporting & application logging | GH #26 |
+| Corrects error parsing "release" data from CKL files | GH #28 |
+| Removes "MAC Level" field from application | GH #29 |
+| Corrects SQLite Error when parsing CKL, XCCDF, WASSP files | GH #38 |
+| Includes download count in "Releases" list | -- |
+
+
+----------
+
 # Version 6.1.1 Beta
 ###### Release Date: 03 June 2016
 
