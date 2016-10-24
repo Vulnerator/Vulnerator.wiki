@@ -1,3 +1,24 @@
+# Version 6.1.3
+###### Release Date: 24 October 2016
+
+| Change Description | Associated Issue |
+| :----------------- | :--------------: |
+| Updates RAR report to use the full DoN Template | GH #31 |
+| Introduces a “Test Plan” report | GH #32 |
+| Incorporates Nessus Scanner Version and Plugin Feed data into reports | GH #33 |
+| Corrects SCAP Import issue due to validation attempt while offline | GH #34 |
+| Adds DIACAP IA / RMF Controls to “STIG Details & Review” report | GH #37 |
+| Corrects issue with IA / RMF Controls missing from POA&M / RAR | GH #43 |
+| Introduces automatic conversion of DIACAP IAC to NIST SP 800-53 controls | GH #44 |
+| Includes “Risk Statement” and “Recommended Corrective Action” in “STIG Details & Review” report | GH #46 |
+| Includes XCCDF data on “STIG Details & Review” Report | GH #47 |
+| Updates “STIG ID” to “V-ID” on “STIG Details & Review” report; includes all identifiers in report | GH #50 |
+| Updates ACAS host name mapping to use NetBIOS if DNS Name is unavailable | GH #51 |
+| Adds “Check Content” to “STIG Details & Review” Page | GH #52 |
+
+
+----------
+
 # Version 6.1.2
 ###### Release Date: 17 August 2016
 
