@@ -1,3 +1,16 @@
+# Version 6.1.4
+###### Release Date: 26 October 2016
+
+| Change Description | Associated Issue |
+| :----------------- | :--------------: |
+| Updates CKL processing to pull all STIG names from consolidated CKL files | GH #61 |
+| Updates RAR to only show “Ongoing” Security Controls | GH #62 |
+| Moves "Useful Links" from "About" Flyout to Title Bar | -- |
+| Adds Version Indicator and "Download" button to lower right-hand corner of Status Bar | --|
+
+
+----------
+
 # Version 6.1.3
 ###### Release Date: 24 October 2016
 
