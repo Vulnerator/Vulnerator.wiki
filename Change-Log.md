@@ -1,3 +1,14 @@
+# Version 6.1.5
+###### Release Date: 03 January 2017
+
+| Change Description | Associated Issue |
+| :----------------- | :--------------: |
+| Incorporates the ability to ingest HP Fortify *.fpr files | GH #35 |
+| Slight UI updates | -- |
+
+
+----------
+
 # Version 6.1.4
 ###### Release Date: 26 October 2016
 
