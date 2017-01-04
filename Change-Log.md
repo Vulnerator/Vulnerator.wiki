@@ -1,3 +1,13 @@
+# Version 6.1.6
+###### Release Date: 04 January 2017
+
+| Change Description | Associated Issue |
+| :----------------- | :--------------: |
+| Corrects issue with parsing of HP Fortify *.fpr files | GH #73 |
+
+
+----------
+
 # Version 6.1.5
 ###### Release Date: 03 January 2017
 
