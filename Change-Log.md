@@ -1,5 +1,5 @@
 # Version 6.1.7
-###### Release Date: 04 January 2017
+###### Release Date: 05 January 2017
 
 | Change Description | Associated Issue |
 | :----------------- | :--------------: |
