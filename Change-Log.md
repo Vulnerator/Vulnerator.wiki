@@ -1,3 +1,13 @@
+# Version 6.1.8
+###### Release Date: 07 March 2017
+
+| Change Description | Associated Issue |
+| :----------------- | :--------------: |
+| Updates *.fpr parsing to correctly report "Not a Finding" issues as "Completed" | GH #89 |
+
+
+----------
+
 # Version 6.1.7
 ###### Release Date: 05 January 2017
 
