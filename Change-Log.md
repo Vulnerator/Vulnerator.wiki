@@ -1,3 +1,18 @@
+# Version 6.1.9
+###### Release Date: 10 April 2017
+
+| Change Description | Associated Issue |
+| :----------------- | :--------------: |
+| Corrects "Unreadable Content" error when opening finalized reports in Excel | GH #7 |
+| Provides proper parsing of all XCCDF rule result codes | GH #6 |
+| Corrects issue with Nessus file host names that contain backslashes preventing the creation of output text files | GH #77 |
+| All relevant fields that may contain a character count exceeding 32,767 are now handled appropriately | GH #84 |
+| HP Fortify files that do not contain a BuildID are now handled correctly | GH #93 |
+| Database foreign key reference issue is corrected | GH #94 |
+
+
+----------
+
 # Version 6.1.8
 ###### Release Date: 07 March 2017
 
